@@ -18,7 +18,7 @@
     "express": "^4.17.1",
     "express-session": "^1.17.0",
     "md5": "^2.2.1",
-    "mongoose": "^5.7.12",
+    "mongoose": "^6.13.13",
     "mongoose-encryption": "^2.0.2",
     "passport": "^0.4.0",
     "passport-local": "^1.0.0",
